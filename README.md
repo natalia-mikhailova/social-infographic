@@ -39,7 +39,13 @@ social-infographic/
 
 ## Installation
 
-Clone directly into your agent's skills directory (for example `~/.gemini/config/skills/` or `.agents/skills/`):
+Install in one command via the Skills CLI:
+
+```bash
+npx skills add natalia-mikhailova/social-infographic
+```
+
+Or clone directly into your agent's skills directory (for example `~/.gemini/config/skills/` or `.agents/skills/`):
 
 ```bash
 git clone https://github.com/natalia-mikhailova/social-infographic.git ~/.gemini/config/skills/social-infographic
